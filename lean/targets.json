@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010348-C666-LeastNondivisorCentralBinomialDensityOneBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f1099f2cf48f7160d968aec3719b9634304faddd827d9b72ed7b652ab148c16b",
+      "source": {
+        "revision": "3982117cf350ec0e0d1ebf1df3b8c39d423aac9f",
+        "path": "README.md",
+        "sha256": "15eae83f80f15f8e3b36bebd82dc4b1672dba75984614b2cc49914e323260ae8",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham",
+          "Imre Z. Ruzsa",
+          "Ernst G. Straus"
+        ],
+        "locator": "Printed page 91, equation (8), and the paragraph defining the least nondivisor immediately before Table 1. PDF page 9.",
+        "prior_credit": "Erdős, Graham, Ruzsa and Straus stated the two bounds in 1975 and omitted the proof. Eric Li’s Corollary 1.7 gives a stronger estimate that implies both inequalities."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, define\n\n$$A(n)=\\min\\left\\{m\\in\\mathbb{Z}_{>0}\\,\\middle|\\,m\\nmid\\binom{2n}{n}\\right\\}.$$\n\nProve that for every real $\\varepsilon>0$, the set of positive integers $n$ satisfying both strict inequalities has natural density one.\n\n$$\\exp\\!\\left((\\log n)^{1/2-\\varepsilon}\\right)<A(n)<\\exp\\!\\left((\\log n)^{1/2+\\varepsilon}\\right).$$\n\nFor $n\\ge 3$, these inequalities give the equivalent formulation that $\\log\\log A(n)/\\log\\log n$ converges to $1/2$ in natural density.",
+          "title": "Density-one bounds for the least nondivisor of the central binomial coefficient in Erdős Problem 731",
+          "value": "Formalize the normal order of the least positive integer failing to divide the central binomial coefficient. The target records the strict inequalities and the natural-density quantifier at each error exponent."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，定义\n\n$$A(n)=\\min\\left\\{m\\in\\mathbb{Z}_{>0}\\,\\middle|\\,m\\nmid\\binom{2n}{n}\\right\\}.$$\n\n证明对每个实数 $\\varepsilon>0$，同时满足以下两条严格不等式的正整数 $n$ 构成自然密度为一的集合。\n\n$$\\exp\\!\\left((\\log n)^{1/2-\\varepsilon}\\right)<A(n)<\\exp\\!\\left((\\log n)^{1/2+\\varepsilon}\\right).$$\n\n对于 $n\\ge 3$，这两条不等式也可表述为 $\\log\\log A(n)/\\log\\log n$ 依自然密度收敛到 $1/2$。",
+          "title": "Erdős 第 731 题中中心二项式系数最小非因子的密度一上下界",
+          "value": "形式化中心二项式系数最小正非因子的典型增长尺度。目标固定两条严格不等式，以及每个误差指数对应的自然密度条件。"
+        }
+      }
+    }
+  }
 }
